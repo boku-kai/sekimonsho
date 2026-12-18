@@ -924,13 +924,13 @@
    "page": "https://dl.ndl.go.jp/pid/1139191/1/8",
    "region": [
     2513,
-    941,
+    850,
     574,
-    358
+    450
    ],
    "rotate": 0,
    "order": 53,
-   "iiif": "https://dl.ndl.go.jp/api/iiif/1139191/R0000008/2513,941,574,358/full/0/default.jpg"
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1139191/R0000008/2513,850,574,450/full/0/default.jpg"
   },
   {
    "file": "glyphs/0055.jpg",
